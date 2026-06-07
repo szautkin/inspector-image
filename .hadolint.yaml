@@ -1,0 +1,15 @@
+# hadolint configuration — https://github.com/hadolint/hadolint
+failure-threshold: warning
+
+ignored:
+  # DL3018: pinning Alpine (apk) package versions is impractical here — the
+  # Alpine repositories move quickly and pins would break builds frequently.
+  # The base image tag (alpine:3.20) is pinned and managed by Dependabot.
+  - DL3018
+  # DL3029: the `--platform=linux/amd64` pin on FROM is intentional. This image
+  # is deliberately amd64-only (Skaha / CANFAR target), and pinning it here lets
+  # local `docker build` produce an amd64 image without an explicit build flag.
+  - DL3029
+
+trustedRegistries:
+  - docker.io

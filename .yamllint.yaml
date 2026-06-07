@@ -1,0 +1,16 @@
+# yamllint configuration — https://yamllint.readthedocs.io
+extends: default
+
+rules:
+  # GitHub Actions and Compose files routinely exceed 80 columns.
+  line-length: disable
+  document-start: disable
+  comments-indentation: disable
+  comments:
+    min-spaces-from-content: 1
+  truthy:
+    # Allow the GitHub Actions `on:` key without warnings.
+    check-keys: false
+
+ignore: |
+  .git/

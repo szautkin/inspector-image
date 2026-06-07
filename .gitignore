@@ -1,0 +1,17 @@
+# Scan / SBOM output produced by CI or local runs
+*.sarif
+sbom*.json
+trivy-results.*
+grype-results.*
+
+# Logs and temp files
+*.log
+tmp/
+.tmp/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
