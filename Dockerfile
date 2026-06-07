@@ -6,7 +6,7 @@
 #   bash >= 4 (Alpine ships bash 5.2), python3 >= 3.7, curl, ca-certs,
 #   POSIX coreutils, linux/amd64, writable $HOME.
 
-FROM --platform=linux/amd64 alpine:3.20
+FROM --platform=linux/amd64 alpine:3.23
 
 ARG SYFT_VERSION=1.18.1
 
